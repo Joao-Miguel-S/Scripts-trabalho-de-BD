@@ -235,14 +235,14 @@ with open('JSON/servidores.json',"r", encoding='utf-8') as file:
 
 
 #          Código de correção de trechos      
-            #       for i in range(len(compraAerea["trechos"]) - 1):
-            #         with open('SQL/UpdateTrechos.sql','a',encoding='utf-8') as Pass:
-            #             insert = "UPDATE Trechos SET codChegada='{0}',codSaida='{1}',where Ordem ='{2}' and fk_Passagem_voucher='{3}' ;\n".format(
-            #                 compraAerea["trechos"][i],
-            #                 compraAerea["trechos"][i+1],
-            #                 (i+1),
-            #                 compraAerea["voucher"],
-            #             )
-            #             Pass.write(insert)
-            # except:
-            #     continue
+#                for i in range(len(compraAerea["trechos"]) - 1):
+#                    with open('SQL/UpdateTrechos.sql','a',encoding='utf-8') as Pass:
+#                        insert = "UPDATE Trechos SET codChegada='{0}',codSaida='{1}' where Ordem ='{2}' and fk_Passagem_voucher='{3}' ;\n".format(
+#                            compraAerea["trechos"][i],
+#                            compraAerea["trechos"][i+1],
+#                            (i+1),
+#                            compraAerea["voucher"],
+#                        )
+#                        Pass.write(insert)
+#            except:
+#                continue
